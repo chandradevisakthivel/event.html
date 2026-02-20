@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+</head>
+<body>
+
+    <!-- Event Title -->
+    <h1>College Tech Workshop 2026</h1>
+    <p>This workshop helps students learn basic front-end development using HTML, CSS, and JavaScript.</p>
+
+    <!-- Event Information -->
+    <h2>Event Information</h2>
+    <table border="1">
+        <tr>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Venue</th>
+            <th>Organizer</th>
+        </tr>
+        <tr>
+            <td>10 March 2026</td>
+            <td>10:00 AM</td>
+            <td>Computer Lab</td>
+            <td>Department of Computer Science</td>
+        </tr>
+    </table>
+
+    <!-- Registration Form -->
+    <h2>Register Now</h2>
+
+    <form>
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Name:</label>
+            <input type="text"><br><br>
+
+            <label>Email:</label>
+            <input type="email"><br><br>
+
+            <label>Phone:</label>
+            <input type="tel"><br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date"><br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </fieldset>
+
+        <br>
+
+        <!-- Event Selection -->
+        <fieldset>
+            <legend>Event Selection</legend>
+
+            <label>Select Event:</label>
+            <select>
+                <option>Web Development</option>
+                <option>AI Workshop</option>
+                <option>UI/UX Design</option>
+            </select>
+
+            <br><br>
+
+            <label>Mode of Participation:</label>
+            <input type="radio" name="mode"> Online
+            <input type="radio" name="mode"> Offline
+        </fieldset>
+
+        <br>
+
+        <!-- Additional Details -->
+        <fieldset>
+            <legend>Additional Details</legend>
+
+            <label>College / Company:</label>
+            <input type="text"><br><br>
+
+            <label>Upload ID Proof:</label>
+            <input type="file"><br><br>
+
+            <label>Comments:</label><br>
+            <textarea rows="4" cols="30"></textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- Confirmation -->
+        <input type="checkbox"> I confirm that the above details are correct.
+
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <!-- Registered Participants -->
+    <h2>Registered Participants</h2>
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Event</th>
+            <th>Mode</th>
+        </tr>
+
+        <tr>
+            <td>Ravi Kumar</td>
+            <td>ravi@email.com</td>
+            <td>9876543210</td>
+            <td>Web Development</td>
+            <td>Online</td>
+        </tr>
+    </table>
+
+    <!-- Footer -->
+    <hr>
+
+    <footer>
+        <p>Contact: support@collegeevent.com</p>
+        <p>Help Desk: +91 9876543210</p>
+        <p>© 2026 College Tech Event</p>
+    </footer>
+
+</body>
+</html>
